@@ -1,0 +1,7 @@
+{
+  "address": "192.168.5.1",
+  "reconnect_command": "systemctl restart networking",
+  "max_fault": 30,
+  "cd_ms": 2000,
+  "interval_ms":100
+}
